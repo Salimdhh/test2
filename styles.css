@@ -1,0 +1,109 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+}
+
+header{
+    background-color: aqua;
+}
+#scroll{
+    background-color: brown;
+    color: white;
+}
+
+img{
+    width: 100%;;
+}
+
+ul li{
+    list-style-type: none;
+    color: white;
+    background-color: burlywood;
+    border-radius: 10px;
+    margin: 20px;
+    text-align: center;
+    width: 200px;
+ }
+ul li a:link{
+    color: white;
+    text-decoration: none;
+ }
+
+ul li a:hover{
+    color: brown;
+ }
+
+ #sec1{
+    background-color: rgb(240, 240, 240);
+    text-shadow: 20px 40px 52% gray;
+ }
+ h2{
+    text-align: center;
+    border-radius: 25px;
+    background-color: rgb(0, 143, 95);
+ }
+
+
+ #sec2{
+   background-image: url(./logo.jpg);
+      background-color: aquamarine;
+      background-position:left right center top bottom;
+      background-attachment: scroll fixed;
+      background-size: cover;
+      opacity: ;
+
+ }
+
+ input{
+    width: 200px;
+    border-radius: 25px;
+    border-color: rgb(68, 33, 33);
+ }
+ input:focus{
+
+    color: red;
+    background-color: yellow;
+
+ }
+
+ footer{
+    background-color: rgb(127, 190, 190);
+    text-align: center;
+    font-variant:ultr-condensed ;
+    font-variant: expanded;
+
+
+ }
+
+
+ #test{
+   color: rgba(69, 10, 38,1)
+ }
+p{
+   list-style-type;
+   list-style-position: ;
+   list-style-image: url();
+   background-color: ;
+   background-clip: b;
+   opacity: ;
+   }
+a:link{
+   color: red;
+}
+button:hover{
+   background-color: aquamarine;
+   width: 200px;
+   height: 200px;
+   border-radius: 10px;
+}
+:visited{
+
+}
+:active{
+
+}
+
+:focus{
+
+   }
+
